@@ -1,0 +1,62 @@
+DATA ANALYST - Job Description
+
+Position Title: Senior Data Analyst
+Experience Required: 3-5 years
+Location: New York, NY / Remote
+
+ABOUT THE ROLE
+We are seeking a Senior Data Analyst to join our Analytics team. You will be responsible for analyzing complex datasets, creating insightful visualizations, and supporting data-driven decision making across the organization. This role offers the opportunity to work with diverse stakeholders and impact business strategy.
+
+KEY RESPONSIBILITIES
+- Extract, transform, and analyze data from multiple sources using SQL
+- Create compelling Power BI dashboards and reports for executive leadership
+- Conduct statistical analysis on business data to identify trends and opportunities
+- Optimize existing reports and automate manual processes
+- Support A/B testing and experimentation initiatives
+- Collaborate with business stakeholders to understand data requirements
+- Document data definitions, assumptions, and analytical methodologies
+- Mentor junior analysts and share best practices
+
+REQUIRED SKILLS & EXPERIENCE
+- 3+ years of professional data analysis experience
+- Advanced SQL proficiency (MySQL, PostgreSQL, or similar)
+- Expertise in Power BI or similar BI tools (Tableau acceptable)
+- Strong Excel skills with advanced functions and pivot tables
+- Professional experience with Python or R for data analysis
+- Statistical analysis and hypothesis testing knowledge
+- Excellent communication and presentation skills
+- Ability to work independently and collaborate in teams
+
+NICE-TO-HAVE SKILLS
+- Experience with cloud platforms (AWS, Azure, or GCP)
+- Tableau experience
+- Git and version control knowledge
+- Project management certifications
+- Published articles or speaking experience on data topics
+
+MUST-HAVE REQUIREMENTS
+- SQL (Required)
+- Power BI (Required)
+- Excel (Required)
+- Python (Required)
+- 3+ years experience (Required)
+
+NICE-TO-HAVE
+- AWS
+- Azure
+- GCP
+- Tableau
+- Git
+
+EDUCATION
+Bachelor's degree in a quantitative field (Statistics, Computer Science, Mathematics, Engineering) or equivalent professional experience
+
+WHAT WE OFFER
+- Competitive salary: $100,000 - $130,000 annually
+- Health insurance, 401(k), flexible work arrangements
+- Professional development budget
+- Collaborative team environment
+- Remote work options available
+
+HOW TO APPLY
+Submit your resume and portfolio of analytical work to careers@company.com

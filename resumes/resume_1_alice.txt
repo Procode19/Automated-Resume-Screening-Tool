@@ -1,0 +1,40 @@
+ALICE JOHNSON
+Email: alice.johnson@email.com | Phone: +1-555-0101 | LinkedIn: linkedin.com/in/alicejohnson
+
+PROFESSIONAL SUMMARY
+Experienced Data Analyst with 4+ years in business intelligence and data visualization. Proficient in SQL, Python, and Excel. Strong expertise in Power BI dashboard development and statistical analysis. Proven track record of transforming raw data into actionable insights for stakeholders.
+
+PROFESSIONAL EXPERIENCE
+
+Senior Data Analyst | Tech Solutions Inc. | Jan 2022 - Present
+- Designed and maintained 15+ Power BI dashboards for executive leadership
+- Optimized SQL queries reducing report generation time by 40%
+- Conducted statistical analysis on customer behavioral data using Python (Pandas, NumPy)
+- Mentored 2 junior analysts on data visualization best practices
+
+Data Analyst | Digital Marketing Corp. | Jun 2020 - Dec 2021
+- Extracted and analyzed data from multiple sources using SQL and Excel
+- Created automated reports using Power BI for sales and marketing teams
+- Improved data quality standards reducing errors by 25%
+
+Junior Data Analyst | StartUp Analytics | Mar 2019 - May 2020
+- Supported data analysis projects using SQL and Excel
+- Assisted in Power BI dashboard creation
+
+TECHNICAL SKILLS
+- Programming: Python (Pandas, NumPy, Matplotlib), SQL (Advanced)
+- Data Visualization: Power BI (Expert), Tableau, Excel (Advanced)
+- Databases: MySQL, PostgreSQL, SQL Server
+- Tools: Git, Jupyter Notebook, Azure
+
+EDUCATION
+Bachelor of Science in Statistics | State University | 2019
+Minor in Computer Science
+
+CERTIFICATIONS
+- Microsoft Certified: Data Analyst Associate
+- Google Data Analytics Certificate
+
+PROJECTS
+Data-Driven Sales Dashboard | Created comprehensive dashboard tracking KPIs for 500+ retail locations
+Customer Segmentation Analysis | Python-based analysis identifying 5 customer segments improving targeting by 30%

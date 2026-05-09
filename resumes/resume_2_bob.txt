@@ -1,0 +1,32 @@
+BOB SMITH
+Email: bob.smith@email.com | Phone: +1-555-0102
+
+SUMMARY
+Full-stack developer with 3+ years experience. Skilled in React, Node.js, and Django. Strong in backend API development and database design. Worked on multiple web applications.
+
+EXPERIENCE
+
+Software Developer | Tech Company | 2021 - Present
+- Developed React components and Node.js APIs
+- Worked with PostgreSQL and MongoDB databases
+- Deployed applications on AWS
+- Used Git for version control
+
+Junior Developer | Web Startup | 2020 - 2021
+- Built basic React applications
+- Assisted with backend development
+
+TECHNICAL SKILLS
+- Languages: JavaScript, Python, SQL
+- Frontend: React, HTML, CSS
+- Backend: Node.js, Django, Express
+- Databases: PostgreSQL, MongoDB, MySQL
+- Cloud: AWS
+- Tools: Git, Docker
+
+EDUCATION
+Bachelor of Science in Computer Science | University | 2020
+
+PROJECTS
+E-commerce Platform | Built full-stack application with React and Node.js
+Todo App | Created simple React app with local storage

@@ -1,0 +1,46 @@
+CAROL WILLIAMS
+Email: carol.williams@email.com | Phone: +1-555-0103
+
+OBJECTIVE
+Machine Learning Engineer with 5+ years expertise in NLP, computer vision, and deep learning. Advanced skills in TensorFlow, PyTorch, and scikit-learn. Published researcher in machine learning applications.
+
+PROFESSIONAL BACKGROUND
+
+ML Engineer | AI Research Lab | 2021 - Present
+- Developed NLP models for text classification and named entity recognition using BERT and transformers
+- Built production ML pipelines using Python, scikit-learn, and TensorFlow
+- Optimized model performance improving accuracy from 87% to 94%
+- Deployed models to AWS using Docker and Kubernetes
+- Conducted research and published 2 peer-reviewed papers
+
+Machine Learning Engineer | Data Science Team | 2019 - 2021
+- Implemented computer vision models using PyTorch and OpenCV
+- Conducted feature engineering and model selection experiments
+- Collaborated on recommendation system using collaborative filtering
+
+Junior ML Developer | Analytics Startup | 2018 - 2019
+- Supported model development projects
+
+EXPERTISE
+- Machine Learning: TensorFlow, PyTorch, Scikit-learn, XGBoost
+- NLP: BERT, Transformers, NLTK, spaCy, Word2Vec
+- Programming: Python (Advanced), SQL, Git
+- Computer Vision: OpenCV, CNN, image classification
+- Cloud: AWS (EC2, S3, SageMaker), Azure ML
+- Deployment: Docker, Kubernetes, FastAPI
+- Big Data: Spark, Pandas, NumPy
+- Statistics: Hypothesis testing, A/B testing, statistical modeling
+
+EDUCATION
+M.S. in Computer Science (AI focus) | Tech University | 2018
+B.S. in Mathematics | University | 2016
+
+PUBLICATIONS & ACHIEVEMENTS
+- "Deep Learning for Medical Image Analysis" - Journal of AI Research
+- First author on NLP paper at ML Conference 2022
+- Kaggle competitions: Top 10% in 5 competitions
+
+PROJECTS
+Sentiment Analysis System | Built NLP pipeline using transformers achieving 92% accuracy
+Medical Image Classification | CNN model for disease detection with 89% sensitivity
+Recommendation Engine | Collaborative filtering system processing 1M+ user interactions

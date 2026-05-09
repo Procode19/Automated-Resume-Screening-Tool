@@ -1,0 +1,26 @@
+DAVID BROWN
+Email: david.brown@email.com | Phone: +1-555-0104
+
+PROFILE
+Aspiring data professional with foundational skills in data analysis and visualization. Recent graduate eager to apply academic knowledge in practical setting. Basic proficiency in Excel and SQL.
+
+EDUCATION
+Bachelor of Science in Business | University | 2023
+
+TECHNICAL SKILLS
+- Tools: Microsoft Excel (Intermediate), Basic SQL, Google Sheets
+- Software: Power BI basics, Microsoft Office Suite
+- Languages: Python basics
+
+PROJECTS & COURSEWORK
+Data Analysis Capstone | Analyzed sales data using Excel and created basic visualizations
+Business Intelligence Project | Learned Power BI fundamentals
+Statistics Course | Applied statistical methods to datasets
+
+INTERNSHIP
+Data Analyst Intern | Summer 2023 | Small Analytics Firm
+- Helped compile data reports using Excel
+- Assisted with basic SQL queries
+
+CERTIFICATIONS
+- Excel for Data Analysis (Online Course)

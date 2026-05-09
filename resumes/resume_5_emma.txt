@@ -1,0 +1,53 @@
+EMMA DAVIS
+Email: emma.davis@email.com | Phone: +1-555-0105
+
+EXECUTIVE SUMMARY
+Data Science Manager with 7+ years of progressive experience in building data-driven solutions. Led cross-functional teams to deliver ML projects in production. Expertise in team leadership, system design, and stakeholder management.
+
+CAREER HISTORY
+
+Data Science Manager | Fortune 500 Company | 2022 - Present
+- Led team of 5 data scientists and engineers on ML initiatives
+- Architected end-to-end ML pipeline for customer analytics
+- Mentored junior team members and conducted technical interviews
+- Managed $2M+ annual budget for data science operations
+- Delivered 8+ production models impacting revenue by $10M+
+
+Senior Data Scientist | Enterprise Tech Company | 2019 - 2022
+- Built predictive models using Python, scikit-learn, and TensorFlow
+- Led data engineering efforts; optimized databases and ETL pipelines
+- Implemented A/B testing framework analyzing 50+ experiments annually
+- Worked with SQL, Spark, and distributed computing
+
+Data Scientist | Analytics Firm | 2017 - 2019
+- Developed classification and regression models
+- Conducted exploratory data analysis and feature engineering
+- Collaborated with business stakeholders on requirements
+
+Junior Data Analyst | Tech Startup | 2016 - 2017
+- Analyzed business metrics using SQL and Python
+
+CORE COMPETENCIES
+- Leadership: Team building, hiring, mentoring, agile management
+- Machine Learning: Python, scikit-learn, TensorFlow, PyTorch, ensemble methods
+- Data Engineering: SQL (expert), Spark, ETL, pipeline architecture
+- Statistics: A/B testing, statistical modeling, experimentation
+- Cloud: AWS (EC2, S3, Lambda, RDS), Google Cloud
+- Tools: Git, Docker, Kubernetes, Jenkins, Apache Airflow
+- Databases: PostgreSQL, MySQL, Cassandra, Redis
+- Big Data: Apache Spark, Hadoop ecosystem
+- Communication: Presentation, technical writing, stakeholder management
+
+EDUCATION
+M.S. in Data Science | Top University | 2016
+B.S. in Computer Science | University | 2014
+
+CERTIFICATIONS & SPEAKING
+- AWS Certified Solutions Architect Associate
+- Speaker at 3 major data science conferences
+- Published article on ML in production
+
+NOTABLE PROJECTS
+Customer Lifetime Value Prediction | Led model development predicting CLV with 85% accuracy; drove $5M revenue impact
+Fraud Detection System | Built real-time fraud detection system deployed to production; flagged 95% of fraudulent transactions
+Recommendation Engine | Designed recommendation system increasing user engagement by 40%
